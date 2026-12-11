@@ -1,6 +1,6 @@
 cask "macviewer" do
-  version "0.3.32"
-  sha256 "debee6b3f7cb3c7f4326a736e40459a7cf02978f006c7ead3c3a6b5f19c493e7"
+  version "0.3.33"
+  sha256 "ba79bab4f7fd6f33c9edd86db60fa89505cd2fdaae37cc64eafdd2069a005d35"
 
   url "https://github.com/DeanOpen/MacViewer/releases/download/v#{version}/MacViewer-#{version}.dmg"
   name "MacViewer"
